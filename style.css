@@ -1,0 +1,53 @@
+@font-face { 
+font-family:"bethia";
+ src: url(FUENTES/bethia\ \(1\)/.ttf);
+
+}
+body{
+background-color: #52131E;
+ font-family: "bethia" ;
+}
+h1 {
+  color: red;
+}
+
+p {
+  color: #ffffff;
+}
+
+.boton {
+  color: white; /* color del texto dentro de un botón */
+}
+.card {
+   background-color: #52131E;
+max-width: 400px;
+margin: auto;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 8px #Fd7136;
+text-align: center;
+img {
+width: 150px;
+height: 150px;
+border-radius: 50%;
+}
+}
+button {
+background-color: #Fd7136;
+color: white;
+border: none;
+padding: 10px 20px;
+cursor: pointer;
+margin-top: 10px;
+}
+button:hover {
+background-color: #0f1010;
+}
+body {
+  background-image: url("fondo.jpg");
+  background-size: cover;        /* hace que la imagen cubra toda la pantalla */
+  background-position: center;   /* centra la imagen */
+  background-repeat: no-repeat;  /* evita que se repita */
+  height: 100vh;                 /* altura del 100% de la pantalla */
+  margin: 0;
+}
